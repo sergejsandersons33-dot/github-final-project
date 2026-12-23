@@ -1,0 +1,10 @@
+t push origin bug-fix-typo
+Username for 'https://github.com': sergejsandersons33-dot
+Password for 'https://sergejsandersons33-dot@github.com': 
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
+remote: 
+remote: Create a pull request for 'bug-fix-typo' on GitHub by visiting:
+remote:      https://github.com/sergejsandersons33-dot/mcino-Introduction-to-Git-and-GitHub/pull/new/bug-fix-typo
+remote: 
+To https://github.com/sergejsandersons33-dot/mcino-Introduction-to-Git-and-GitHub.git
+ * [new branch]      bug-fix-typo -> bug-fix-typo
